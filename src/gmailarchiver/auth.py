@@ -10,8 +10,7 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 
 SCOPES = [
-    "https://www.googleapis.com/auth/gmail.readonly",
-    "https://www.googleapis.com/auth/gmail.modify",
+    "https://mail.google.com/",
 ]
 
 TOKEN_FILE = Path.home() / ".gmailarchiver" / "token.json"
