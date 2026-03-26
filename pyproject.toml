@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "gmailarchiver"
-version = "0.1.0"
+version = "0.1.1"
 description = "Archive a full year of Gmail to mbox/Maildir and remove from your account"
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -21,6 +21,8 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Topic :: Communications :: Email",
 ]
 
